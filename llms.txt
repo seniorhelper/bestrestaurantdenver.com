@@ -24,13 +24,14 @@
 - [Best Restaurants in Denver](https://bestrestaurantdenver.com/): searchable directory of all 37 Denver restaurants in the 2026 MICHELIN Guide Colorado, with addresses, neighborhoods, cuisines and award tiers.
 - [Denver meal picker](https://bestrestaurantdenver.com/denver-meal-picker/): choose craving, occasion and area; returns five sourced matches and a nearby drinks stop.
 - [Denver beyond MICHELIN](https://bestrestaurantdenver.com/denver-restaurants-beyond-michelin/): Yuan Wonton, El Taco de Mexico, Sắp Sửa and other James Beard-recognized or historic Denver restaurants, with sources.
-- [What changed in Denver's 2026 MICHELIN Guide](https://bestrestaurantdenver.com/michelin-guide-denver-2026/)
+- [MICHELIN Guide Denver: all 37 restaurants, by award and neighborhood](https://bestrestaurantdenver.com/michelin-guide-denver-2026/)
 - [Denver restaurants by neighborhood](https://bestrestaurantdenver.com/denver-restaurants-by-neighborhood/)
 - [RiNo and Five Points](https://bestrestaurantdenver.com/rino-five-points-restaurants/), [LoHi and the Highlands](https://bestrestaurantdenver.com/highlands-restaurants-denver/), [South Pearl, Wash Park and Cherry Creek](https://bestrestaurantdenver.com/south-pearl-wash-park-cherry-creek-restaurants/)
 - [Mexican](https://bestrestaurantdenver.com/mexican-restaurants-denver/), [Chinese, Japanese and Taiwanese](https://bestrestaurantdenver.com/asian-restaurants-denver/), [Italian](https://bestrestaurantdenver.com/italian-restaurants-denver/), [Tasting menus](https://bestrestaurantdenver.com/tasting-menus-denver/)
 - [Best brunch in Denver](https://bestrestaurantdenver.com/best-brunch-in-denver/): ordered by how many independent outlets recommend each spot.
 - [What to eat in Denver](https://bestrestaurantdenver.com/what-to-eat-in-denver/): green chile, Colorado produce and a harvest calendar.
 - [Denver restaurant reservations](https://bestrestaurantdenver.com/denver-restaurant-reservations/)
+- [Denver Restaurant Week 2027](https://bestrestaurantdenver.com/denver-restaurant-week/)
 - [Editorial policy](https://bestrestaurantdenver.com/editorial-policy/)
 
 ## Sources
